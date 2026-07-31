@@ -11,3 +11,19 @@ body {
 .card {
     background: rgba(255, 255, 255, 1);
 }
+
+.ships {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: visible;
+  z-index: 0;
+}
+
+.ships span {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background-image: url('ship_cargo.png');
+  background-size: cover;
+}
