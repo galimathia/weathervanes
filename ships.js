@@ -21,4 +21,7 @@
         animate();
     }
 
+    const interval = 1000;
+    const handle = setInterval(createShip, interval);
+
 }) ();
